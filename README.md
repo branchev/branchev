@@ -1,64 +1,154 @@
+
+<div align="center">
+
 # Boris Ranchev
 
-### Software Engineer · AI Product Builder · Technical Founder
+### Technical Founder · Software Engineer · AI Product Builder
 
-[Book a meeting](https://cal.com/boris-ranchev) · [LinkedIn](https://www.linkedin.com/in/boris-ranchev-725548177)
+**Engineering the technology. Building the business.**
 
-**I turn complex problems into meaningful technology products.**
+[![Book an Intro Call](https://img.shields.io/badge/BOOK_AN_INTRO_CALL-181818?style=for-the-badge&logo=calendly&logoColor=white)](https://cal.com/boris-ranchev)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/boris-ranchev-725548177)
+[![Fanbound](https://img.shields.io/badge/FANBOUND-343434?style=for-the-badge&logo=rocket&logoColor=white)](https://fanbound.app)
 
-With a professional background in investment funds, fintech,
-and media intelligence, I build software where precision,
-reliability, and execution matter.
+📍 Sofia, Bulgaria · Global mindset
 
-I operate at the intersection of software engineering,
-artificial intelligence, and entrepreneurship — transforming
-ambitious ideas into scalable products with real business value
+</div>
 
-## 🚀 What I'm building
+---
 
-### Fanbound
+## Beyond writing code.
 
-An AI-powered sports travel platform with the
-ambition of becoming an essential companion
-for sports fans worldwide.
+I'm a software engineer and technical founder with a professional
+background spanning hedge funds, financial automation, media
+intelligence and SaaS development.
 
-**Follow your club. Explore the world.**
+I build systems where precision, reliability and execution matter —
+transforming complex business challenges into scalable technology.
 
-## 💼 Professional Expertise
+Today, my focus extends beyond software engineering: building
+products, creating businesses and exploring what becomes possible
+at the intersection of artificial intelligence and entrepreneurship.
 
-- **Event-Driven Automation** — Designing intelligent workflows
-  that eliminate manual processes and orchestrate business operations.
+---
 
-- **Data Engineering & Intelligence** — Transforming complex datasets
-  into reliable, actionable information for decision-making.
+## 🚀 Currently Building
 
-- **API Integrations & Interoperability** — Connecting independent
-  systems into seamless, unified digital ecosystems.
+### [Fanbound](https://fanbound.app)
 
-- **SaaS Product Development** — Architecting scalable, maintainable
-  platforms around real business needs.
+> **Follow your club. Explore the world.**
 
-- **End-to-End Product Engineering** — Building software products
-  from initial concept and architecture to deployment.
+An independent, early-stage technology venture at the intersection
+of artificial intelligence, sports and travel.
 
-- **Applied AI & Automation** — Combining artificial intelligence
-  with reliable software engineering to solve real-world problems.
+Built with a global vision and the ambition to create a new
+generation of digital experiences for sports fans.
 
-## Selected Work
+![Stage](https://img.shields.io/badge/STAGE-PRE--LAUNCH-181818?style=flat-square)
+![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-2563EB?style=flat-square)
+![Vision](https://img.shields.io/badge/VISION-GLOBAL-181818?style=flat-square)
 
-- Automated financial reconciliation, data validation,
-  and operational reporting processes for hedge funds.
+🌐 **[fanbound.app](https://fanbound.app)**
 
-- Helped build a media intelligence platform from the
-  ground up, covering data discovery, analytics,
-  and business process automation.
+---
 
-- Designed and implemented SaaS platforms, distributed
-  services, and complex third-party integrations.
+## 🤝 Building the Founding Team
 
-## 🤝 Let's Connect
+![Co-Founder](https://img.shields.io/badge/OPEN_TO-CO--FOUNDER_CONVERSATIONS-238636?style=for-the-badge)
 
-Open to entrepreneurial collaborations, strategic
-partnerships, investment conversations, and ambitious
-technology projects.
+I'm looking for a **Business Co-Founder** — a complementary
+entrepreneurial partner who shares the ambition to build
+a globally relevant technology company.
 
+| My ownership | Your ownership |
+| :--- | :--- |
+| Technical vision | Business strategy |
+| Product architecture | Market development |
+| Engineering execution | Commercial partnerships |
+| Technology & innovation | Fundraising & investor relations |
+| Product development | Go-to-market execution |
+
+I'm interested in people with entrepreneurial drive, commercial
+intelligence, strategic thinking and the willingness to build
+from zero.
+
+**Not looking to hire. Looking to build together.**
+
+[![Let's Talk](https://img.shields.io/badge/LET'S_TALK-181818?style=for-the-badge&logo=calendly&logoColor=white)](https://cal.com/boris-ranchev)
+
+---
+
+## 💼 Selected Engineering Experience
+
+| Industry | Engineering impact |
+| :--- | :--- |
+| **Hedge Funds & Finance** | Financial reconciliation, operational reporting, data validation and workflow automation |
+| **Media Intelligence** | Search infrastructure, analytics engines, billing systems and data discovery |
+| **SaaS & Digital Platforms** | Product architecture, backend infrastructure and complex business workflows |
+| **Enterprise Integrations** | Identity providers, external APIs, payment and subscription ecosystems |
+| **Applied AI** | Agent-assisted development, intelligent automation and AI-powered product engineering |
+
+---
+
+## ⚙️ Engineering & Technology
+
+My technical expertise spans application architecture,
+distributed systems, data infrastructure, intelligent
+automation and production delivery.
+
+| Engineering domain | Technologies & capabilities |
+| :--- | :--- |
+| **Backend Engineering** | Python · Django · Django REST Framework · FastAPI · Flask · SQLAlchemy · Pydantic · Alembic |
+| **Software Architecture** | Domain-Driven Design · Hexagonal Architecture · Modular Monoliths · Microservices · Dependency Injection · Repository & Unit of Work |
+| **Data & Search Infrastructure** | PostgreSQL · MySQL · Redis · Elasticsearch · Lucene · Pandas · Polars |
+| **Distributed Systems** | Apache Kafka · RabbitMQ · Celery · Celery Beat · Event-Driven Architecture · Asynchronous Processing · Idempotency |
+| **API & Interoperability** | REST APIs · Webhooks · HTTPX · OAuth 2.0 · Third-Party Integrations · Provider-Agnostic Interfaces |
+| **Identity & Security** | Azure AD B2C · Authentication · Authorization · Identity Federation |
+| **Infrastructure & Delivery** | Docker · Docker Compose · Kubernetes · Nginx · AWS Lambda · Argo CD · GitHub Actions · CI/CD |
+| **Quality Engineering** | pytest · Integration Testing · Coverage Enforcement · Ruff · Automated Quality Gates |
+| **AI-Assisted Engineering** | Agentic Workflows · Structured Prompting · LLM-Assisted Development |
+| **AI Research & Development** | LLM Integration · Model Context Protocol (MCP) · Retrieval-Augmented Generation (RAG) · Vector Retrieval · AI Orchestration |
+
+---
+
+## 🧠 Engineering Philosophy
+
+**Architecture with purpose**
+
+Complexity must be justified by the problem it solves.
+
+**Reliability by design**
+
+Quality, testability and resilience are engineering requirements,
+not afterthoughts.
+
+**Automation as leverage**
+
+Technology should eliminate operational friction and multiply
+human capabilities.
+
+**AI with engineering discipline**
+
+Artificial intelligence amplifies engineering fundamentals
+rather than replacing them.
+
+**Business-driven engineering**
+
+Technology is a means of creating value, not an end in itself.
+
+---
+
+## 🌍 Let's Connect
+
+Open to meaningful conversations with founders, investors,
+strategic partners and technology leaders.
+
+<div align="center">
+
+**Great products start with ambitious ideas.**  
+**Great companies start with the right people.**
+
+[![Book a Meeting](https://img.shields.io/badge/BOOK_A_MEETING-181818?style=for-the-badge&logo=calendly&logoColor=white)](https://cal.com/boris-ranchev)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/boris-ranchev-725548177)
+
+</div>
